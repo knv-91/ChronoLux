@@ -1,0 +1,32 @@
+.showcase{
+  max-width:1300px;
+  margin:120px auto;
+  padding:0 30px;
+
+  opacity: 0;
+  transform: translateY(50px);
+  animation: sectionReveal 1s ease forwards;
+  animation-delay: 0.8s;
+}
+
+@keyframes sectionReveal{
+  to{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.showcase-grid{
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+
+  margin-top:40px;
+}
+
+.showcase h2{
+  text-align:center;
+  font-size:32px;
+  letter-spacing:2px;
+}

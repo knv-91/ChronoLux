@@ -1,0 +1,191 @@
+/* ===============================
+   GLOBAL WATCHES PAGE LAYOUT
+================================ */
+
+.watches-page{
+  display:flex;
+  min-height:100vh;
+  background:#ffffff;
+  color:#111;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* ===============================
+   FILTER SIDEBAR (LIGHT LUXURY)
+================================ */
+
+.filters{
+  width:260px;
+  padding:28px 24px;
+  background:#fafafa;
+  border-right:1px solid #eee;
+}
+
+.filters h3{
+  font-size:20px;
+  margin-bottom:22px;
+  font-weight:600;
+}
+
+/* Filter Groups */
+.filter-group{
+  margin-bottom:26px;
+}
+
+.filter-group p{
+  color:#d4af37;       /* luxury gold */
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.filter-group label{
+  display:block;
+  font-size:14px;
+  margin-bottom:6px;
+  color:#444;
+  cursor:pointer;
+}
+
+.filter-group input{
+  margin-right:6px;
+}
+
+/* ===============================
+   PREMIUM RANGE SLIDER
+================================ */
+
+input[type="range"]{
+  appearance:none;
+  -webkit-appearance:none;
+  -moz-appearance:none;
+
+  width:100%;
+  height:6px;
+  border-radius:10px;
+  background:#e6e6e6;
+  outline:none;
+  margin-top:10px;
+}
+
+/* Slider Thumb */
+input[type="range"]::-webkit-slider-thumb{
+  appearance:none;
+  -webkit-appearance:none;
+
+  height:18px;
+  width:18px;
+  border-radius:50%;
+  background:#d4af37;
+  cursor:pointer;
+  box-shadow:0 3px 8px rgba(0,0,0,0.15);
+  transition:0.25s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover{
+  transform:scale(1.15);
+}
+
+input[type="range"]::-moz-range-thumb{
+  height:18px;
+  width:18px;
+  border-radius:50%;
+  background:#d4af37;
+  border:none;
+}
+
+/* ===============================
+   PRODUCTS AREA
+================================ */
+
+.products-area{
+  flex:1;
+  padding:36px 40px;
+  background:#ffffff;
+}
+
+/* ===============================
+   SORT DROPDOWN (APPLE STYLE)
+================================ */
+
+.sort-bar{
+  display:flex;
+  justify-content:flex-end;
+  margin-bottom:26px;
+}
+
+.sort-bar select{
+  background:#fff;
+  border:1px solid #ddd;
+  padding:10px 14px;
+  border-radius:8px;
+  color:#111;
+  font-weight:500;
+  transition:0.25s;
+}
+
+.sort-bar select:hover{
+  border-color:#d4af37;
+  box-shadow:0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ===============================
+   PRODUCT GRID
+================================ */
+
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:26px;
+}
+
+/* ===============================
+   PAGINATION (LIGHT PREMIUM)
+================================ */
+
+.pagination{
+  margin-top:50px;
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+
+.pagination button{
+  background:#fff;
+  border:1px solid #ddd;
+  padding:8px 14px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.pagination button:hover{
+  border-color:#d4af37;
+  color:#d4af37;
+}
+
+.pagination .active{
+  background:#d4af37;
+  color:#000;
+  border-color:#d4af37;
+}
+
+/* ===============================
+   RESPONSIVE (REAL SHOP STYLE)
+================================ */
+
+@media(max-width:900px){
+
+  .watches-page{
+    flex-direction:column;
+  }
+
+  .filters{
+    width:100%;
+    border-right:none;
+    border-bottom:1px solid #eee;
+  }
+
+  .products-area{
+    padding:26px;
+  }
+}

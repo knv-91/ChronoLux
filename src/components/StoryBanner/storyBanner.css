@@ -1,0 +1,67 @@
+.story-banner{
+  min-height:80vh;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1547996160-81dfa63595aa");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:80px 40px;
+  margin:80px 0;
+}
+
+.story-overlay{
+  max-width:1200px;
+  width:100%;
+  color:white;
+  text-align:center;
+}
+
+.story-subtitle{
+  text-transform:uppercase;
+  letter-spacing:3px;
+  font-size:14px;
+  margin-bottom:18px;
+  opacity:0.85;
+}
+
+.story-overlay h2{
+  max-width:900px;
+  margin:0 auto 50px;
+  font-size:48px;
+  line-height:1.2;
+  color:white;
+}
+
+.brand-story-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.brand-story-grid div{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(8px);
+  padding:28px;
+  border-radius:24px;
+  transition:0.4s ease;
+}
+
+.brand-story-grid div:hover{
+  transform:translateY(-6px);
+  background:rgba(255,255,255,0.12);
+}
+
+.brand-story-grid h3{
+  color:#d4af37;
+  margin-bottom:12px;
+  font-size:24px;
+}
+
+.brand-story-grid p{
+  line-height:1.7;
+  color:#f3f3f3;
+}

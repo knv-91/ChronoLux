@@ -1,0 +1,43 @@
+.luxury-cta-strip{
+  margin-top:100px;
+  padding:100px 40px;
+  text-align:center;
+  background:#0f0f0f;
+  color:white;
+}
+
+.cta-label{
+  text-transform:uppercase;
+  letter-spacing:3px;
+  color:#d4af37;
+  font-size:13px;
+  margin-bottom:16px;
+}
+
+.luxury-cta-strip h2{
+  color:white;
+  margin-bottom:20px;
+}
+
+.cta-subtext{
+  max-width:700px;
+  margin:0 auto 30px;
+  line-height:1.9;
+  color:#ddd;
+}
+
+.cta-btn{
+  padding:14px 30px;
+  border:none;
+  border-radius:30px;
+  background:#d4af37;
+  color:#111;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.35s ease;
+}
+
+.cta-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 24px rgba(212,175,55,0.3);
+}

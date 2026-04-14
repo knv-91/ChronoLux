@@ -1,0 +1,103 @@
+.admin-support-page{
+  padding:40px;
+  background:#f8f8f8;
+  min-height:100vh;
+}
+
+.admin-header{
+  margin-bottom:30px;
+}
+
+.admin-header h1{
+  font-size:34px;
+  margin-bottom:8px;
+}
+
+.admin-header p{
+  color:#666;
+}
+
+.messages-table{
+  background:#fff;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+thead{
+  background:#111;
+  color:#fff;
+}
+
+th,
+td{
+  padding:18px;
+  text-align:left;
+  border-bottom:1px solid #eee;
+}
+
+tbody tr:hover{
+  background:#fafafa;
+}
+
+.delete-btn{
+  border:none;
+  background:#111;
+  color:#fff;
+  padding:8px 14px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.delete-btn:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+.resolve-btn{
+  border:1px solid black;
+  background:#fff;
+  color:#111;
+  padding:8px 14px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.resolve-btn:hover{
+  background:#d4af37;
+  color:#000;
+  border: none;
+}
+
+/* .resolve-btn{
+  border: none;
+  background: #e8f7ee;
+  color: #1b7f4a;
+
+  padding: 8px 14px;
+  border-radius: 20px;
+
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: all 0.3s ease;
+}
+
+.resolve-btn:hover{
+  background: #1b7f4a;
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0.6px 18px rgba(27, 127, 74, 0.2);
+}
+
+.resolve-btn:active{
+  transform: scale(0.97);
+} */

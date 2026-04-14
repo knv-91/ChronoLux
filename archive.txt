@@ -1,0 +1,180 @@
+{/* <div className="flagship-specs">
+
+          <h3 className="spec-title">Technical Specifications</h3>
+
+          {[
+            {
+              id:"global",
+              title:"Global Features",
+              items:["Swiss Made", "Automatic Chronograph", "300m Water Resistance", "42mm Case Diameter"]
+            },
+
+            {
+              id:"case",
+              title:"Case Details",
+              items:["High-Tech Black Ceramic Case", "Rose Gold PVD Bezel", "Sapphire Crystal with AR Coating", "Screw-down Crown"]
+            },
+
+            {
+              id:"dial",
+              title:"Dial Details",
+              items:["Black Dial with Gold Accents", "Super-LumiNova Makers", "Chronograph Sub-Dials", "Date Window at 6 o'clock"]
+            },
+
+            {
+              id:"movement",
+              title:"Movement",
+              items:["Swiss Automatic Calibre", "Power Reserve: 60 hours", "28,800 vibrations per hour", "Exhibition Caseback"]
+            },
+
+            {
+              id:"bracelet",
+              title:"Bracelet",
+              items:["Black Ceramic Bracelet", "Folding Clasp", "Push-Button Release", "Integrated Design"]
+            }
+          ] .map(section => (
+            <div key={section.id} className="spec-accordion">
+              <div className="spec-header" onClick={() => SetOpenSpec(openSpec === section.id ? null : section.id)}>
+               <span>{section.title}</span>
+               <span className={`arrow ${openSpec === section.id ? "open" : ""}`}>
+                ▾
+               </span>
+              </div>
+
+            <div className={`spec-body ${openSpec === section.id ? "active" : ""}`}>
+              <ul>
+                {section.items.map((item, i) => (
+                   <li key={i}>{item}</li>
+                 ))}
+              </ul>
+            </div>
+            </div>
+          ))}
+         
+        </div> */}
+
+      {/* <section className="brand-story">
+        <div className="story-img">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" />
+        </div>
+
+        <div className="story-text">
+          <h2>Crafted for Exploration</h2>
+          <p>
+            The Captain Cook High-Tech Ceramic Chronograph pushes the boundaries of
+            modern watchmaking. Combining high-tech materials with precision Swiss
+            engineering, it delivers unmatched durability and performance.
+          </p>
+        </div>
+      </section> */}
+
+      {/* <div className="product-reviews">
+        <Reviews />
+      </div> */}
+
+
+      https://www.rado.com/media/sgecom_contentsystem/PDP_Images/cc_htc_chrono_r32190153_bico_carousel_1.jpg?im=Resize=(1024,682),aspect=fill;Crop=(0,0,1024,682),gravity=Center
+
+      https://www.rado.com/media/sgecom_contentsystem/PDP_Images/cc_htc_chrono_r32190153_bico_carousel_2.jpg?im=Resize=(1024,682),aspect=fill;Crop=(0,0,1024,682),gravity=Center
+
+      https://www.rado.com/media/sgecom_contentsystem/PDP_Images/cc_htc_chrono_r32190153_bico_carousel_3.jpg?im=Resize=(1024,682),aspect=fill;Crop=(0,0,1024,682),gravity=Center
+
+      https://www.omegawatches.com/media/wysiwyg/SP_FoiS_31030405006001_pushblock_large.jpg
+
+
+ProductStory.jsx :-
+
+import { useEffect, useRef } from "react";
+import "./productStory.css";
+
+export default function ProductStory({ story }){
+
+  const ref = useRef(null)
+
+  useEffect(()=>{
+    const observer = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(entry.isIntersecting){
+          entry.target.classList.add("show")
+        }
+      })
+    },{threshold:0.3})
+
+    if(ref.current) observer.observe(ref.current)
+  },[])
+
+  return(
+
+    <section ref={ref} className="product-story">
+
+      <div className="story-grid">
+
+        <div className="story-image">
+          <img
+            src="https://www.rado.com/media/catalog/product/c/a/captaincook_r32190153_wrist_a.png?im=AspectCrop=(1300,1300),allowExpansion,location=(0.5,0.5);Resize=(1300,1300),aspect=fill;Crop=(0,0,1300,1300),gravity=Center"
+            alt="Luxury Watch"
+          />
+        </div>
+
+        <div className="story-text">
+
+          <p className="story-tag">LESS IS MORE</p>
+
+          <div className="story-divider"></div>
+
+          <h2>
+            RADO CAPTAIN COOK HIGH-TECH CERAMIC CHRONOGRAPH 
+          </h2>
+
+          <p>
+            In outdoor pursuits, at-a-glance accuracy is essential, and that comes easy with substantial hour and minute hands that point to equally purposeful indexes – all of which are finished with white Super LumiNova®. 
+            The second, minute and hour chronograph hands all sport a painted red tip for easy identification. 
+            Overall, the dial feels supremely well balanced, with its three subdials lending an unmistakeable sense of energy – a chrono hour counter is a new addition to Captain Cook chronographs. 
+            Rado’s moving anchor symbol is at 12 o’clock, rotating on a synthetic ruby backplate, and there’s a trapezoidal date window at 6 o’clock shaped to match the indexes. 
+            Around the edge runs a subtle minute track, surrounded by a turning bezel with deliberately spartan engraved markings. 
+            Collectively, it’s all a brilliant demonstration of ‘less is more’ – which helps explain why the piece never feels too energetic. 
+            This approach also applies to the Rado calibre R801 automatic movement, featuring a 59-hour power reserve, whose svelte dimensions mean the height of the case, including the crystal, measures just 16.2mm – making it easy to accessorise an outfit.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+  )
+}
+
+mongodb://localhost:27017/
+
+await transporter.sendMail({
+        from:process.env.EMAIL_USER,
+        to:process.env.EMAIL_USER,
+        subject:"New Concierge Inquiry - Chronolux",
+        html:`
+        <h2>New Support Message</h2>
+        <p><strong>Name:</strong> ${name}</p>
+        <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Phone:</strong> ${phone}</p>
+        <p><strong>Message:</strong> ${message}
+        `
+      });
+
+
+  const transporter = nodemailer.createTransport({
+    service:"gmail",
+    auth:{
+      user:process.env.EMAIL_USER,
+      pass:process.env.EMAIL_PASS
+    }
+  })
+
+
+https://www.google.com/maps?q=Chandigarh&output=embed
+
+
+<button className="editorial-btn" onClick={() => window.open("https://www.omegawatches.com/watches/speedmaster/heritage-models/first-omega-in-space/product", "_blank")}>
+          Discover the Story
+        </button>
+
+
+https://www.omegawatches.com/media/wysiwyg/SP_FoiS_31030405006001_pushblock_large.jpg
